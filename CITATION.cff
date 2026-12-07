@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it using the metadata in this file."
+title: "Elementor Cases"
+authors:
+  - family-names: "Nascimento"
+    given-names: "Diego Pereira do"
+    email: "diego@teologico.club"
+    orcid: "https://orcid.org/0009-0008-6487-9890"
+    website: "https://diegopn.github.io/"
+abstract: "WordPress extension providing a configurable client-cases carousel widget for Elementor."
+type: software
+license: "GPL-3.0-only"
+repository-code: "https://github.com/diegopn/elementor-cases-master"
